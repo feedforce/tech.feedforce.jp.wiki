@@ -31,6 +31,7 @@
 
 - どうしてもレビュしてもらわないと心配 😱 
     - Qiita:Team や、このリポジトリの Issue をご利用ください
+    - Slack の [#tech-blog](https://feedforce.slack.com/messages/C02R7ECGU) チャンネルもどうぞ
 
 ## その他メモ
 
