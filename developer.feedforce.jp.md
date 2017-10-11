@@ -42,3 +42,11 @@
     - `/archive`
 - [固定ページ](http://help.hatenablog.com/entry/pages)
     - 未使用
+
+### デザイン
+
+- [テーマストア Innocent](http://blog.hatena.ne.jp/-/store/theme/6653586347149180725) _2017/10/11 時点_
+
+### 素材など
+
+- [Google Drive](https://drive.google.com/open?id=0BzBZQNhDIgXFV1gyRzd3TE9VdHc)
