@@ -1,5 +1,3 @@
-# 開発者ブログ設定メモ
-
 **http://developer.feedforce.jp**
 
 ## 記事を書く
