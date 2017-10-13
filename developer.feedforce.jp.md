@@ -55,7 +55,7 @@ http://tech-feedforce.hatenablog.jp/
 
 ### 推奨; 記事カテゴリの利用
 
-![記事カテゴリの利用](wiki/images/article_settings_2.png)
+<img src="/feedforce/tech.feedforce.jp/wiki/images/article_settings_2.png" alt="記事カテゴリの利用" width="500">
 
 - 主なカテゴリ（仮。ヘッダーのメニューに表示）
     - `バックエンド`
@@ -70,7 +70,7 @@ http://tech-feedforce.hatenablog.jp/
 
 ### 推奨; アイキャッチ画像の設定
 
-![アイキャッチ画像の設定](wiki/images/article_settings_1.png)
+<img src="/feedforce/tech.feedforce.jp/wiki/images/article_settings_1.png" alt="アイキャッチ画像の設定" width="500">
 
 記事内に画像がなくても、デフォルトのアイキャッチ画像が利用できます。
 
