@@ -6,7 +6,7 @@ http://tech-feedforce.hatenablog.jp/
 以下のいずれかの方法で記事を書けます。
 
 1. 自分のはてな ID でブログメンバーとして参加する
-    - 既存の「管理者」メンバーに追加してもらう
+    - 既存の「管理者」メンバーに追加してもらう（共用アカウントからも追加できます）
     - [ブログメンバー設定](http://blog.hatena.ne.jp/feedmatic/tech-feedforce.hatenablog.jp/members)
 2. 共用アカウントでログインして利用する
     - [はてなアカウント `id:tech-feedforce`](http://sv01.feedforce.jp/redmine/projects/tech/wiki/%E5%85%B1%E6%9C%89%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88#はてなアカウント)
