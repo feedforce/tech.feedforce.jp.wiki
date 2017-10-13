@@ -53,7 +53,9 @@ http://tech-feedforce.hatenablog.jp/
 そういう意味で、匿名投稿アカウントを用意してるので、公開に臆してしまいそうなひともぜひ参加してほしいな〜
 </details>
 
-### 記事カテゴリの利用
+### 推奨; 記事カテゴリの利用
+
+![記事カテゴリの利用](wiki/images/article_settings_2.png)
 
 - 主なカテゴリ（仮。ヘッダーのメニューに表示）
     - `バックエンド`
@@ -66,6 +68,11 @@ http://tech-feedforce.hatenablog.jp/
     - `React.js`
     - など
 
+### 推奨; アイキャッチ画像の設定
+
+![アイキャッチ画像の設定](wiki/images/article_settings_1.png)
+
+記事内に画像がなくても、デフォルトのアイキャッチ画像が利用できます。
 
 ## FAQ
 
