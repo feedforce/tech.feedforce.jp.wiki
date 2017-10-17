@@ -1,5 +1,4 @@
-http://tech-feedforce.hatenablog.jp/  
-**http://developer.feedforce.jp** ※設定依頼中
+**http://developer.feedforce.jp**
 
 ## 準備
 
