@@ -56,16 +56,13 @@
 
 <img src="/feedforce/tech.feedforce.jp/wiki/images/article_settings_2.png" alt="記事カテゴリの利用" width="500">
 
-- 主なカテゴリ（仮。ヘッダーのメニューに表示）
-    - `バックエンド`
-    - `インフラ`
-    - `フロントエンド`
-    - `お知らせ`
-- それ以外（タグとして活用）
-    - `Ruby on Rails`
-    - `Docker`
-    - `React.js`
-    - など
+
+- `お知らせ`
+- `社内勉強会`
+- `Ruby on Rails`
+- `Docker`
+- `React.js`
+- など
 
 ### 推奨; アイキャッチ画像の設定
 
