@@ -54,6 +54,8 @@
 
 ### 推奨; 記事カテゴリの利用
 
+適度に適当に
+
 <img src="/feedforce/tech.feedforce.jp/wiki/images/article_settings_2.png" alt="記事カテゴリの利用" width="500">
 
 
@@ -66,9 +68,10 @@
 
 ### 推奨; アイキャッチ画像の設定
 
+記事内に画像がなくても、デフォルトのアイキャッチ画像が利用できます。
+
 <img src="/feedforce/tech.feedforce.jp/wiki/images/article_settings_1.png" alt="アイキャッチ画像の設定" width="500">
 
-記事内に画像がなくても、デフォルトのアイキャッチ画像が利用できます。
 
 ## FAQ
 
